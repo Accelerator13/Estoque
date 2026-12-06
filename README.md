@@ -1,51 +1,53 @@
-# 📦 Sistema de Controle de Estoque
+# 📦 Controle de Estoque com Código de Barras
 
-<p align="center">
-  <img src="https://img.shields.io/github/repo-size/Accelerator13/Estoque?style=for-the-badge" alt="Repo Size">
-  <img src="https://img.shields.io/github/languages/count/Accelerator13/Estoque?style=for-the-badge" alt="Languages Count">
-  <img src="https://img.shields.io/github/forks/Accelerator13/Estoque?style=for-the-badge" alt="Forks">
+App web para celular que criei para agilizar o controle de estoque da loja de informática onde trabalho. Em vez de digitar código por código, é só apontar a câmera do celular para o código de barras do produto.
+
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
 </p>
 
-O **Sistema de Estoque** é uma aplicação voltada para o gerenciamento inteligente de mercadorias, controle de entradas e saídas de produtos e otimização operacional para estabelecimentos comerciais. O projeto foi estruturado com foco em performance, facilidade de uso e organização de dados.
+---
+
+## 🚀 O que ele faz
+
+- **📷 Leitura de código de barras pela câmera** do celular (biblioteca [html5-qrcode](https://github.com/mebjas/html5-qrcode))
+- **📦 Cadastro de produtos**: ao ler um código que ainda não existe, o app já abre o cadastro com o código preenchido
+- **🔄 Entradas e saídas** de produtos com um toque
+- **⚠️ Alerta de estoque baixo** e contagem de produtos zerados
+- **🏷️ Filtros por categoria** e busca na lista de produtos
+- **🕓 Histórico** de todas as movimentações
+- **🔐 Bloqueio por PIN** para ninguém mexer sem autorização
+- **💾 Backup em JSON**, para exportar e importar os dados
+
+Os dados ficam salvos no próprio aparelho (`localStorage`), então o app funciona sem servidor e sem login.
 
 ---
 
-## 🚀 Funcionalidades Principais
+## 🛠️ Tecnologias
 
-- **📦 Cadastro de Produtos:** Inclusão, edição e exclusão de itens com especificações detalhadas (nome, preço, quantidade, categoria).
-- **🔄 Movimentação de Estoque:** Registro em tempo real de entradas (compras/reposição) e saídas (vendas/baixas).
-- **⚠️ Alertas Automáticos:** Notificações visuais quando um produto atinge a quantidade mínima configurada no estoque.
-- **📊 Relatórios e Consultas:** Visualização simplificada da saúde atual do inventário e histórico recente de movimentações.
-
----
-
-## 🛠️ Tecnologias Utilizadas
-
-Este projeto foi construído utilizando as seguintes tecnologias e ferramentas:
-
-### Frontend / Interface
-- **[Sua tecnologia ex: React / TypeScript]** - Estruturação da aplicação e tipagem estática.
-- **[Sua tecnologia ex: Tailwind CSS]** - Estilização moderna, responsiva e otimizada.
-
-### Backend / Banco de Dados
-- **[Sua tecnologia ex: Node.js / Express]** - Construção e gerenciamento da API Restful.
-- **[Sua tecnologia ex: Supabase / MySQL / PostgreSQL]** - Armazenamento de dados persistente, controle de autenticação e histórico.
+- **HTML, CSS e JavaScript puro**, sem framework
+- **html5-qrcode** para acessar a câmera e decodificar os códigos
+- **localStorage** para guardar produtos e histórico
 
 ---
 
-## 💻 Como Rodar o Projeto Localmente
+## 💻 Como rodar
 
-Siga as instruções abaixo para configurar o ambiente e executar a aplicação em sua máquina:
-
-### Pré-requisitos
-Antes de começar, certifique-se de ter instalado em sua máquina:
-- [Git](https://git-scm.com/)
-- [Node.js](https://nodejs.org/) (versão 18 ou superior recomendada)
-
-### 🧩 Clonando o Repositório
 ```bash
-# Clone o repositório
-git clone [https://github.com/Accelerator13/Estoque.git](https://github.com/Accelerator13/Estoque.git)
-
-# Acesse a pasta do projeto
+git clone https://github.com/Accelerator13/Estoque.git
 cd Estoque
+```
+
+Depois é só abrir o `index.html` no navegador.
+
+> A câmera só funciona em páginas servidas por **HTTPS** ou em `localhost`. Para testar no celular, use um servidor local (por exemplo, a extensão Live Server do VS Code) ou publique o projeto no GitHub Pages ou na Netlify.
+
+---
+
+## 👨‍💻 Autor
+
+Feito por **Alexandre Pereira**, desenvolvedor web júnior em Uberlândia (MG).
+
+[LinkedIn](https://www.linkedin.com/in/alexandre-pereira1318xd) · [Portfólio](https://portfolio-alexande051198.netlify.app/) · [GitHub](https://github.com/Accelerator13)
