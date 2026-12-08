@@ -1,6 +1,6 @@
 # 📦 Controle de Estoque com Código de Barras
 
-App web para celular que criei para agilizar o controle de estoque da loja de informática onde trabalho. Em vez de digitar código por código, é só apontar a câmera do celular para o código de barras do produto.
+App web para celular que criei por conta própria para agilizar o controle de estoque no meu dia a dia de trabalho. Em vez de digitar código por código, é só apontar a câmera do celular para o código de barras do produto.
 
 <p>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
